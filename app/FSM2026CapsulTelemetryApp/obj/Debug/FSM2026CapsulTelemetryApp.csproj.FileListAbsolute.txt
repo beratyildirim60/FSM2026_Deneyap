@@ -1,0 +1,10 @@
+C:\Users\berat\Documents\Visual Studio 2022\FSM2026CapsulTelemetryApp\bin\Debug\FSM2026CapsulTelemetryApp.exe.config
+C:\Users\berat\Documents\Visual Studio 2022\FSM2026CapsulTelemetryApp\bin\Debug\FSM2026CapsulTelemetryApp.exe
+C:\Users\berat\Documents\Visual Studio 2022\FSM2026CapsulTelemetryApp\bin\Debug\FSM2026CapsulTelemetryApp.pdb
+C:\Users\berat\Documents\Visual Studio 2022\FSM2026CapsulTelemetryApp\obj\Debug\FSM2026CapsulTelemetryApp.csproj.AssemblyReference.cache
+C:\Users\berat\Documents\Visual Studio 2022\FSM2026CapsulTelemetryApp\obj\Debug\FSM2026CapsulTelemetryApp.Form1.resources
+C:\Users\berat\Documents\Visual Studio 2022\FSM2026CapsulTelemetryApp\obj\Debug\FSM2026CapsulTelemetryApp.Properties.Resources.resources
+C:\Users\berat\Documents\Visual Studio 2022\FSM2026CapsulTelemetryApp\obj\Debug\FSM2026CapsulTelemetryApp.csproj.GenerateResource.cache
+C:\Users\berat\Documents\Visual Studio 2022\FSM2026CapsulTelemetryApp\obj\Debug\FSM2026CapsulTelemetryApp.csproj.CoreCompileInputs.cache
+C:\Users\berat\Documents\Visual Studio 2022\FSM2026CapsulTelemetryApp\obj\Debug\FSM2026CapsulTelemetryApp.exe
+C:\Users\berat\Documents\Visual Studio 2022\FSM2026CapsulTelemetryApp\obj\Debug\FSM2026CapsulTelemetryApp.pdb
